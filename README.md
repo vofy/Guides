@@ -2,7 +2,7 @@
 
 Pretty useful guides to do a variety of things.
 
-**Read online:** https://vofy.github.io/guides/
+**Read online:** https://vofy.github.io/Guides/
 
 The guides live in [`docs/`](docs/) as Markdown and are published with
 [Zensical](https://zensical.org/) to GitHub Pages
