@@ -1,0 +1,104 @@
+site_name: Guides
+site_description: Pretty useful guides to do a variety of things
+site_url: https://vofy.github.io/guides/
+repo_url: https://github.com/vofy/guides
+repo_name: vofy/guides
+edit_uri: edit/master/docs/
+
+nav:
+  - Úvod: index.md
+  - Linux:
+      - Systém:
+          - Pacman: linux/system/pacman.md
+          - Užitečné balíčky: linux/system/balicky.md
+          - SSH: linux/system/ssh.md
+          - Šifrování disku (cryptsetup): linux/system/cryptsetup.md
+          - Fonty ve Firefoxu: linux/system/firefox-fonty.md
+      - Hardware:
+          - NVIDIA na Arch Linuxu: linux/hardware/nvidia-arch.md
+          - Poseidon (Fedora): linux/hardware/poseidon.md
+          - Linux TV: linux/hardware/linux-tv.md
+          - RFID (libnfc): linux/hardware/libnfc.md
+      - Systemd:
+          - Služby: linux/systemd/index.md
+          - Certbot renew timer: linux/systemd/certbot-renew/index.md
+      - Příručky (PDF): linux/prirucky/index.md
+  - Sítě:
+      - ip: networking/ip.md
+      - firewalld: networking/firewalld.md
+      - Wake-on-LAN: networking/wake-on-lan.md
+      - VPN přes L2TP/IPsec: networking/l2tp-vpn.md
+      - Instalace pfSense: networking/pfsense.md
+  - Servery a služby:
+      - Docker:
+          - Základy: servers/docker/index.md
+          - Aplikace: servers/docker/aplikace.md
+      - Nginx: servers/nginx.md
+      - Nextcloud: servers/nextcloud.md
+      - Keycloak: servers/keycloak.md
+      - 389 Directory Server: servers/389ds.md
+      - Samba: servers/samba/index.md
+      - Monitoring:
+          - Grafana: servers/monitoring/grafana.md
+          - Prometheus: servers/monitoring/prometheus.md
+  - Databáze:
+      - MariaDB: databases/mariadb.md
+      - PostgreSQL: databases/postgresql.md
+      - MSSQL: databases/mssql.md
+  - Vývoj:
+      - Git a GitHub: development/git.md
+      - C – kompilace pro Windows: development/c-cross-compile-windows.md
+      - Rust – Cargo: development/rust-cargo.md
+      - Web:
+          - Backend: development/web/backend.md
+          - Frontend: development/web/frontend.md
+          - Frontend skripty: development/web/frontend-skripty.md
+      - VHDL:
+          - Základní struktury: development/vhdl/zakladni-struktury.md
+          - Multiplexer: development/vhdl/multiplexer.md
+  - Windows:
+      - Správa Windows: windows/sprava.md
+      - Linuxové alternativy: windows/linux-alternativy.md
+  - Software:
+      - Blender – střih videa: software/blender-strih-videa.md
+
+theme:
+  name: material
+  language: cs
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Tmavý režim
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Světlý režim
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.snippets:
+      base_path: [docs]
+      check_paths: true
