@@ -6,7 +6,7 @@ Pretty useful guides to do a variety of things.
 
 The guides live in [`docs/`](docs/) as Markdown and are published with
 [Zensical](https://zensical.org/) to GitHub Pages
-on every push to `master`.
+on every push to `main`.
 
 ## Local preview
 
